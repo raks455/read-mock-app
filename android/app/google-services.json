@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "690093781183",
+    "project_id": "gyankala-2ac73",
+    "storage_bucket": "gyankala-2ac73.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:690093781183:android:d55445d0e477b29dc8d60a",
+        "android_client_info": {
+          "package_name": "com.gyankala.con"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4VTV6gkLsB2IzGnEwybqE7rXgGLaxBlA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
